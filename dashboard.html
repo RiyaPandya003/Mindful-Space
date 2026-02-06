@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - MindfulSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <h3>MindfulSpace</h3>
+    <button class="logout" id="logoutBtn">Logout</button>
+
+  </header>
+
+  <!-- Main Content -->
+  <main class="dashboard">
+
+    <section class="welcome">
+      <h1 id="welcomeText"></h1>
+
+      <p>How are you feeling today? Let's nurture your wellbeing together.</p>
+    </section>
+
+    <!-- Stats -->
+   <section class="stats">
+  <div class="stat-card">
+    <span id="sessionCount">0</span>
+    <p>Meditation Sessions</p>
+  </div>
+
+  <div class="stat-card">
+    <span id="minuteCount">0</span>
+    <p>Minutes Meditated</p>
+  </div>
+
+  <div class="stat-card">
+    <span id="journalCount">0</span>
+    <p>Journal Entries</p>
+  </div>
+
+  <div class="stat-card">
+    <span id="moodCount">0</span>
+    <p>Mood Check-ins</p>
+  </div>
+</section>
+
+    <!-- Feature Cards -->
+    <section class="features">
+
+  <a href="meditation.html" class="feature-card">
+    <h3>Meditation Timer</h3>
+    <p>Start a guided meditation session with calming ambient sounds.</p>
+  </a>
+
+  <a href="breathing.html" class="feature-card">
+    <h3>Breathing Exercise</h3>
+    <p>Practice mindful breathing with visual guidance to reduce stress.</p>
+  </a>
+
+  <a href="journal.html" class="feature-card">
+    <h3>Mood Journal</h3>
+    <p>Track your thoughts and emotions in your personal journal.</p>
+  </a>
+
+  <a href="progress.html" class="feature-card">
+    <h3>Progress Tracking</h3>
+    <p>Visualize your wellness journey with insights and statistics.</p>
+  </a>
+
+</section>
+
+
+  </main>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

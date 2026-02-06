@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Progress - MindfulSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h3>MindfulSpace</h3>
+    <a href="dashboard.html" class="back-link">← Back</a>
+  </header>
+
+  <main class="progress">
+
+    <h1>Your Wellness Progress</h1>
+    <p class="subtitle">
+      Small steps matter. Here’s how you’re doing 🌱
+    </p>
+
+    <div class="progress-card">
+      <h3>Meditation</h3>
+      <p><span id="progSessions">0</span> sessions</p>
+      <progress id="sessionBar" value="0" max="20"></progress>
+
+      <p><span id="progMinutes">0</span> minutes</p>
+      <progress id="minuteBar" value="0" max="200"></progress>
+    </div>
+
+    <div class="progress-card">
+      <h3>Journaling</h3>
+      <p><span id="progJournals">0</span> entries</p>
+      <progress id="journalBar" value="0" max="30"></progress>
+
+      <p><span id="progMoods">0</span> mood check-ins</p>
+      <progress id="moodBar" value="0" max="30"></progress>
+    </div>
+
+  </main>
+
+  <script src="js/progress.js"></script>
+</body>
+</html>

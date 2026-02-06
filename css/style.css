@@ -1,0 +1,592 @@
+:root {
+  --bg-main: #fdf6ef;
+  --bg-card: #ffffff;
+  --primary: #e07a5f;
+  --secondary: #f2e9e4;
+  --text-main: #3d3a35;
+  --text-muted: #8d8a84;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+/* ---------- Landing Page ---------- */
+
+.landing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero {
+  max-width: 700px;
+  padding: 40px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: var(--text-muted);
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.btn.secondary {
+  background: white;
+  color: var(--text-main);
+  border: 1px solid #ddd;
+}
+
+.btn.full {
+  width: 100%;
+}
+
+.btn {
+  transition: 
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+
+/* ---------- Auth Page ---------- */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: var(--bg-card);
+  padding: 32px;
+  width: 380px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.auth-card h2 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+label {
+  font-size: 13px;
+  margin-top: 12px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.switch {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.switch span {
+  color: var(--primary);
+  cursor: pointer;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.navbar h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.logout {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+/* ---------- Dashboard ---------- */
+
+  .dashboard {
+  padding: 40px 80px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.welcome h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+/* ---------- Stats ---------- */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: var(--secondary);
+  padding: 26px 24px;
+  border-radius: 18px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.stat-card span {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.stat-card {
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  background: #e6cbbc;
+}
+
+/* ---------- Features ---------- */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.feature-card {
+  display: block;
+  background: var(--bg-card);
+  height: 200px;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.feature-card {
+  transition: 
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px) scale(1.01);
+}
+
+
+
+.feature-card h3 {
+  font-family: 'Playfair Display', serif;
+  margin-top: 50px;
+}
+
+.feature-card p {
+  color: var(--text-muted);
+  padding-top:10px ;
+  font-size: 14px;
+}
+.switch {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+#toggleBtn {
+  color: var(--primary);
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+#toggleBtn:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Meditation Timer ---------- */
+
+.meditation {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.meditation h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.timer-display {
+  font-size: 64px;
+  margin: 30px 0;
+  font-weight: 500;
+}
+
+.time-options {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.time-options button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: var(--secondary);
+  cursor: pointer;
+}
+
+.time-options button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: var(--text-muted);
+}
+
+/* ---------- Ambient Sound Selector ---------- */
+
+.sound-control {
+  margin: 20px 0 30px;
+  text-align: center;
+}
+
+.sound-control p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.sound-options {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Hide default radio */
+.sound-options input {
+  display: none;
+}
+
+/* Pill style */
+.sound-options label span {
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: var(--secondary);
+  color: var(--text-main);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.sound-options label span:hover {
+  background: #eadfd7;
+}
+
+/* Active (checked) */
+.sound-options input:checked + span {
+  background: var(--primary);
+  color: white;
+}
+
+/* ---------- Breathing Exercise ---------- */
+
+.breathing {
+  max-width: 500px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.breathing h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.breathing-circle {
+  width: 220px;
+  height: 220px;
+  margin: 40px auto;
+  border-radius: 50%;
+  background: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 4s ease-in-out;
+}
+
+.breathing-circle span {
+  font-size: 18px;
+  color: var(--text-main);
+}
+
+.breathing-circle {
+  transition: 
+    transform 4s ease-in-out,
+    box-shadow 4s ease-in-out;
+}
+
+.breathing-circle.inhale {
+  box-shadow: 0 0 40px rgba(199, 58, 19, 0.35);
+}
+
+.breathing-circle.exhale {
+  transform: scale(1);
+}
+
+
+/* ---------- Mood Journal ---------- */
+
+.journal {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.journal h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.mood-selector {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.mood-selector button {
+  font-size: 24px;
+  background: var(--secondary);
+  border: none;
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mood-selector button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.mood-selector button:hover {
+  transform: scale(1.1);
+}
+
+textarea {
+  width: 100%;
+  height: 140px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 20px;
+  resize: none;
+}
+
+#saveMsg {
+  margin-top: 12px;
+  color: var(--success);
+  font-size: 14px;
+}
+
+/* ---------- Progress Dashboard ---------- */
+
+.progress {
+  max-width: 700px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.progress h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.progress-card {
+  background: var(--bg-card);
+  padding: 28px;
+  border-radius: 20px;
+  margin: 30px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+  text-align: left;
+}
+
+.progress-card h3 {
+  margin-bottom: 14px;
+  font-family: 'Playfair Display', serif;
+}
+
+.progress-card p {
+  margin: 8px 0 4px;
+  font-size: 14px;
+}
+
+progress {
+  width: 100%;
+  height: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+progress::-webkit-progress-bar {
+  background-color: var(--secondary);
+}
+
+progress::-webkit-progress-value {
+  background-color: var(--primary);
+}
+
+/* ---------- Journal History ---------- */
+
+.history {
+  max-width: 650px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.history h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.history-list {
+  margin-top: 30px;
+}
+
+.history-card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.history-card:hover {
+  transform: translateY(-4px);
+}
+
+.history-date {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.history-mood {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.history-preview {
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+.history-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+
+/* ---------- Page Fade In ---------- */
+
+body {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+
